@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hello, Lucky! ♡ 今日の背中押し占い</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Heisei Retro & American Girl Vibe -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:ital,wght@0,600;1,600&family=Yomogi&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Zen Maru Gothic"', 'sans-serif'],
+            display: ['"Pacifico"', 'cursive'],
+            serif: ['"Playfair Display"', 'serif'],
+            hand: ['"Yomogi"', 'cursive'],
+          },
+          colors: {
+            strawberry: {
+              50: '#fff0f5',
+              100: '#ffe1ec',
+              200: '#ffc4da',
+              300: '#ff96be',
+              400: '#ff649e',
+              500: '#f53b7f',
+              600: '#d91f63',
+            },
+            clover: {
+              400: '#9ab973',
+              500: '#7a9e52',
+            },
+            mint: {
+              100: '#e2f8f1',
+              200: '#c3efe1',
+            }
+          },
+          boxShadow: {
+            'fluffy': '0 18px 40px -12px rgba(245, 59, 127, 0.22)',
+            'sticker': '0 6px 0 rgba(255, 196, 218, 0.85), 0 12px 24px -8px rgba(217, 31, 99, 0.18)',
+            'card': '0 10px 30px -10px rgba(217, 31, 99, 0.12)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      /* Fluffy pastel pink + cream + subtle polka dot retro texture */
+      background-color: #fff2f7;
+      background-image:
+        radial-gradient(rgba(255, 150, 190, 0.28) 1.5px, transparent 1.5px),
+        radial-gradient(circle at 15% 15%, rgba(255, 225, 236, 0.9) 0%, transparent 45%),
+        radial-gradient(circle at 85% 20%, rgba(226, 248, 241, 0.75) 0%, transparent 42%),
+        radial-gradient(circle at 50% 90%, rgba(255, 235, 243, 0.95) 0%, transparent 50%);
+      background-size: 22px 22px, 100% 100%, 100% 100%, 100% 100%;
+      background-attachment: fixed;
+      min-height: 100vh;
+    }
+
+    @keyframes fadeUp {
+      0% { opacity: 0; transform: translateY(18px) scale(0.97); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(-1deg); }
+      50% { transform: translateY(-7px) rotate(1.5deg); }
+    }
+
+    @keyframes twinkle {
+      0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.85; }
+      50% { transform: scale(1.22) rotate(12deg); opacity: 1; }
+    }
+
+    .animate-fade-up {
+      animation: fadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .animate-float {
+      animation: floatSlow 4.2s ease-in-out infinite;
+    }
+
+    .animate-twinkle {
+      animation: twinkle 2.8s ease-in-out infinite;
+    }
+
+    .btn-candy {
+      background: linear-gradient(135deg, #ff7ab0 0%, #f53b7f 55%, #ff85b3 100%);
+      background-size: 200% auto;
+      border: 2px solid #ffffff;
+      box-shadow: 0 5px 0 #d91f63, 0 12px 24px -6px rgba(245, 59, 127, 0.45);
+      transition: all 0.2s ease;
+    }
+    .btn-candy:hover {
+      background-position: right center;
+      transform: translateY(-2px);
+      box-shadow: 0 7px 0 #d91f63, 0 16px 28px -6px rgba(245, 59, 127, 0.5);
+    }
+    .btn-candy:active {
+      transform: translateY(3px);
+      box-shadow: 0 2px 0 #d91f63, 0 6px 14px -4px rgba(245, 59, 127, 0.35);
+    }
+
+    .lace-card {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 2px dashed rgba(255, 150, 190, 0.75);
+      box-shadow: 0 14px 35px -12px rgba(245, 59, 127, 0.18), inset 0 0 0 4px rgba(255, 240, 245, 0.65);
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.86);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 2px solid rgba(255, 255, 255, 0.95);
+      box-shadow: 0 12px 30px -10px rgba(245, 59, 127, 0.14);
+    }
+
+    .text-retro-shadow {
+      text-shadow: 2px 2px 0px #ffffff, 4px 4px 0px rgba(255, 150, 190, 0.45);
+    }
+  </style>
+</head>
+<body class="text-rose-950 antialiased pb-16 overflow-x-hidden">
+  <!-- Decorative Floating Stickers (Stars, Hearts, Cherries) -->
+  <div class="fixed inset-0 overflow-hidden pointer-events-none -z-10 select-none">
+    <!-- Retro Burst Star Top Left -->
+    <svg class="absolute top-6 -left-4 w-24 h-24 text-strawberry-200/80 animate-twinkle" viewBox="0 0 100 100" fill="currentColor">
+      <path d="M50 0 L59 35 L95 25 L68 50 L95 75 L59 65 L50 100 L41 65 L5 75 L32 50 L5 25 L41 35 Z"/>
+    </svg>
+    <!-- Soft Star Top Right -->
+    <svg class="absolute top-20 right-4 w-14 h-14 text-strawberry-300/60 animate-float" viewBox="0 0 100 100" fill="currentColor">
+      <path d="M50 5 L61 38 L95 50 L61 62 L50 95 L39 62 L5 50 L39 38 Z"/>
+    </svg>
+    <!-- Clover Bottom Left -->
+    <div class="absolute bottom-24 left-5 text-3xl text-clover-400/50 animate-float" style="animation-delay: 1s;">🍀</div>
+    <!-- Sparkle Bottom Right -->
+    <div class="absolute bottom-14 right-6 text-2xl text-strawberry-300/80 animate-twinkle" style="animation-delay: 0.6s;">✦</div>
+    <!-- Soft Blurred Orbs -->
+    <div class="absolute -top-20 -right-20 w-72 h-72 rounded-full bg-strawberry-200/40 blur-3xl"></div>
+    <div class="absolute bottom-10 -left-20 w-72 h-72 rounded-full bg-mint-200/50 blur-3xl"></div>
+  </div>
+
+  <!-- Toast Notification (Never use alert) -->
+  <div id="toast" class="fixed top-5 left-1/2 -translate-x-1/2 z-50 hidden opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-strawberry-500 text-white text-sm font-bold px-5 py-3 rounded-full shadow-lg border-2 border-white flex items-center gap-2">
+      <i id="toast-icon" class="fa-solid fa-heart text-pink-100"></i>
+      <span id="toast-message">保存したよ！</span>
+    </div>
+  </div>
+
+  <!-- Image Preview Modal (For saving to Photo Library via long-press) -->
+  <div id="image-modal" class="fixed inset-0 z-50 hidden bg-rose-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white/95 rounded-[2rem] p-5 max-w-sm w-full shadow-2xl border-2 border-strawberry-200 animate-fade-up text-center relative">
+      <button
+        id="close-image-modal"
+        type="button"
+        class="absolute top-3 right-3 w-8 h-8 rounded-full bg-strawberry-50 text-strawberry-500 hover:bg-strawberry-100 flex items-center justify-center font-bold cursor-pointer"
+        aria-label="閉じる"
+      >
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <h3 class="text-sm font-black text-strawberry-500 mb-1 mt-1">📸 おみくじ画像ができたよ！</h3>
+      <p class="text-[11px] text-rose-900/75 font-medium mb-3">
+        画像を<span class="font-bold text-strawberry-500">長押し</span>して<br />「写真に保存」を選んでね♡
+      </p>
+
+      <div class="rounded-2xl overflow-hidden border-2 border-strawberry-100 shadow-sm mb-4 bg-strawberry-50">
+        <img id="generated-lucky-img" src="" alt="Hello, Lucky! の結果カード" class="w-full h-auto block" />
+      </div>
+
+      <button
+        id="download-lucky-img-btn"
+        type="button"
+        class="w-full py-2.5 px-4 rounded-full bg-strawberry-500 hover:bg-strawberry-600 text-white text-xs font-bold shadow-sm transition-all flex items-center justify-center gap-1.5 cursor-pointer"
+      >
+        <i class="fa-solid fa-download"></i>
+        <span>ファイルとしてダウンロード</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Main Container -->
+  <main class="max-w-xl mx-auto px-4 pt-10 sm:pt-14">
+    <!-- Header -->
+    <header class="text-center mb-8 animate-fade-up">
+      <div class="inline-flex items-center gap-1.5 bg-white/90 border-2 border-strawberry-200 px-4 py-1.5 rounded-full text-xs font-bold text-strawberry-500 shadow-sm mb-4">
+        <span>全人類ハッピー化計画💫</span>
+      </div>
+
+      <h1 class="font-display text-5xl sm:text-6xl tracking-wide text-strawberry-500 text-retro-shadow leading-tight mb-3 py-1">
+        Hello, Lucky!
+      </h1>
+
+      <p class="font-serif italic text-strawberry-400 text-sm sm:text-base mb-5 tracking-wider">
+        — Sweet moments &amp; Good vibes only ♡ —
+      </p>
+
+      <!-- Manifesto: English main + Small Japanese subtitle -->
+      <div class="max-w-md mx-auto space-y-2.5 px-2">
+        <p class="font-serif italic text-xs sm:text-sm text-rose-900/85 leading-relaxed">
+          In this world overflowing with so many dislikes,<br />
+          I want to find just as much love and happiness.<br />
+          May you ride the waves of every mood you feel.
+        </p>
+        <p class="text-[10px] sm:text-[11px] text-strawberry-500/85 leading-relaxed font-medium">
+          たくさんの嫌いに溢れたこの世界で<br />
+          同じくらいの大好きや幸せを見つけていたい<br />
+          あなたのどんな気分も乗りこなしていけますように
+        </p>
+      </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="glass-card rounded-full p-1.5 mb-6 grid grid-cols-3 gap-1" aria-label="メニュー">
+      <button type="button" data-tab="fortune" class="tab-btn active-tab py-2 px-1 sm:px-2 rounded-full transition-all flex flex-col items-center justify-center leading-tight bg-gradient-to-r from-strawberry-400 to-strawberry-500 text-white shadow-sm cursor-pointer">
+        <span class="font-serif italic text-[10px] sm:text-xs font-bold tracking-wide truncate max-w-full">Check your fortune</span>
+        <span class="text-[8px] sm:text-[9px] font-medium opacity-90 mt-0.5 truncate max-w-full">ラッキーを引く</span>
+      </button>
+      <button type="button" data-tab="world" class="tab-btn py-2 px-1 sm:px-2 rounded-full text-strawberry-500 hover:bg-strawberry-50 transition-all flex flex-col items-center justify-center leading-tight cursor-pointer">
+        <span class="font-serif italic text-[10px] sm:text-xs font-bold tracking-wide truncate max-w-full">Lucky Moments</span>
+        <span class="text-[8px] sm:text-[9px] font-medium opacity-80 mt-0.5 truncate max-w-full">世界のラッキー</span>
+      </button>
+      <button type="button" data-tab="mine" class="tab-btn py-2 px-1 sm:px-2 rounded-full text-strawberry-500 hover:bg-strawberry-50 transition-all flex flex-col items-center justify-center leading-tight cursor-pointer">
+        <span class="font-serif italic text-[10px] sm:text-xs font-bold tracking-wide truncate max-w-full">Today's Little Joys</span>
+        <span class="text-[8px] sm:text-[9px] font-medium opacity-80 mt-0.5 truncate max-w-full">私の振り返り</span>
+      </button>
+    </nav>
+
+    <!-- Section 1: Fortune Draw -->
+    <section id="panel-fortune" class="tab-panel space-y-6 animate-fade-up">
+      <!-- Input & Draw Card -->
+      <div class="lace-card rounded-[2rem] p-6 sm:p-8 relative">
+        <div class="flex items-start gap-2 text-sm font-bold text-strawberry-600 mb-2">
+          <span class="mt-0.5">🍒</span>
+          <label for="hesitation-input" class="leading-snug">
+            今、ちょっと迷っていることは？<br />
+            <span class="text-xs font-medium text-strawberry-400">（空欄でも・ボタン選択でもOK）</span>
+          </label>
+        </div>
+
+        <!-- Quick Category Buttons (Optional) -->
+        <div id="topic-chips" class="flex flex-wrap gap-2 mb-3">
+          <button type="button" data-topic="友達" class="topic-chip px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-white border-2 border-strawberry-100 text-strawberry-500 hover:bg-strawberry-50 transition-all cursor-pointer">
+            友達
+          </button>
+          <button type="button" data-topic="勉強" class="topic-chip px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-white border-2 border-strawberry-100 text-strawberry-500 hover:bg-strawberry-50 transition-all cursor-pointer">
+            勉強
+          </button>
+          <button type="button" data-topic="恋愛" class="topic-chip px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-white border-2 border-strawberry-100 text-strawberry-500 hover:bg-strawberry-50 transition-all cursor-pointer">
+            恋愛
+          </button>
+          <button type="button" data-topic="自分自身" class="topic-chip px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-white border-2 border-strawberry-100 text-strawberry-500 hover:bg-strawberry-50 transition-all cursor-pointer">
+            自分自身
+          </button>
+        </div>
+
+        <input
+          id="hesitation-input"
+          type="text"
+          maxlength="80"
+          placeholder="例：あいつに連絡するべき？"
+          class="w-full px-4 py-3.5 rounded-2xl bg-white border-2 border-strawberry-100 focus:border-strawberry-400 focus:ring-4 focus:ring-strawberry-100 outline-none text-sm sm:text-base text-rose-950 placeholder-strawberry-300 transition-all mb-5"
+        />
+
+        <button
+          id="draw-btn"
+          type="button"
+          class="w-full btn-candy text-white font-black text-base sm:text-lg py-4 px-6 rounded-full flex items-center justify-center gap-2.5 cursor-pointer"
+        >
+          <span class="font-display tracking-wider text-xl">Hello, Lucky!</span>
+          <span class="text-sm font-bold">を引く ✦</span>
+        </button>
+
+        <p class="text-center text-[11px] sm:text-xs text-strawberry-400 mt-4 font-medium">
+          ※「やめとけ」「時間がない」「期待できない」等の結果は一生出ません♡
+        </p>
+      </div>
+
+      <!-- Fortune Result Card (Hidden initially) -->
+      <div id="fortune-result" class="hidden lace-card rounded-[2rem] p-6 sm:p-8 relative overflow-hidden">
+        <!-- Decorative Corner Sticker -->
+        <div class="absolute -top-1 -right-1 bg-clover-400 text-white text-[10px] font-black px-4 py-1.5 rounded-bl-2xl shadow-sm flex items-center gap-1">
+          <span>🍀</span>
+          <span id="result-origin">WORLD PROVERB</span>
+        </div>
+
+        <div id="result-topic-wrap" class="hidden mb-4 text-center pt-2">
+          <span class="inline-flex items-center gap-1.5 text-xs sm:text-sm bg-strawberry-50 text-strawberry-600 border border-strawberry-200 px-3.5 py-1.5 rounded-full">
+            <span>🍓</span>
+            <span id="result-topic"></span>
+          </span>
+        </div>
+
+        <!-- Proverb Box (Simple & Impactful like a love fortune slip) -->
+        <div class="text-center mt-2 mb-6 px-2">
+          <span class="inline-block font-serif italic text-[11px] font-bold tracking-widest uppercase text-strawberry-400 mb-3">
+            Today's Lucky Words ♡
+          </span>
+          <p id="result-proverb-en" class="font-serif italic text-xl sm:text-2xl font-semibold text-strawberry-500 leading-snug mb-3">
+            Fortune favors the bold.
+          </p>
+          <p id="result-proverb-ja" class="text-sm sm:text-base font-bold text-rose-900/90 leading-relaxed">
+            運命は勇気ある者に微笑む。
+          </p>
+        </div>
+
+        <!-- One-liner Message (Main Punchline) -->
+        <div class="bg-strawberry-50/90 border-2 border-strawberry-200/80 rounded-2xl p-5 mb-6 text-center shadow-sm">
+          <p id="result-message" class="font-hand text-lg sm:text-xl font-bold text-rose-950 leading-relaxed">
+            迷ってる時点で答えは決まってる。
+          </p>
+        </div>
+
+        <!-- Quick Actions after draw -->
+        <div class="flex flex-col sm:flex-row gap-3 mb-3">
+          <button
+            id="redraw-btn"
+            type="button"
+            class="flex-1 py-3 px-4 rounded-full bg-white hover:bg-strawberry-50 border-2 border-strawberry-200 text-strawberry-500 font-bold text-sm transition-all flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <i class="fa-solid fa-rotate-right"></i>
+            <span>もう一回Luckyを引く</span>
+          </button>
+          <button
+            id="goto-log-btn"
+            type="button"
+            class="flex-1 py-3 px-4 rounded-full bg-strawberry-500 hover:bg-strawberry-600 text-white font-bold text-sm shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <i class="fa-solid fa-heart"></i>
+            <span>よかったことを残す</span>
+          </button>
+        </div>
+
+        <!-- SNS Share Buttons -->
+        <div class="flex flex-wrap items-center justify-center gap-2 pt-3 border-t border-strawberry-100">
+          <button
+            id="save-image-btn"
+            type="button"
+            class="py-2 px-4 rounded-full bg-gradient-to-r from-pink-500 via-rose-400 to-orange-300 hover:opacity-90 text-white text-xs font-bold shadow-sm transition-all flex items-center gap-1.5 cursor-pointer"
+          >
+            <i class="fa-brands fa-instagram"></i>
+            <span>画像で保存（ストーリー用）</span>
+          </button>
+          <button
+            id="copy-result-btn"
+            type="button"
+            class="py-2 px-4 rounded-full bg-white hover:bg-strawberry-50 border border-strawberry-200 text-strawberry-500 text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer"
+          >
+            <i class="fa-regular fa-copy"></i>
+            <span>テキストをコピー</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mini World Good Thing Preview on Home Tab -->
+      <div class="glass-card rounded-[2rem] p-5 sm:p-6">
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="text-xs sm:text-sm font-bold text-strawberry-600 flex items-center gap-1.5">
+            <span>🍰</span>
+            <span>世界の誰かの「よかったこと」</span>
+          </h3>
+          <button
+            type="button"
+            id="shuffle-mini-btn"
+            class="text-xs font-bold text-strawberry-500 hover:text-strawberry-600 flex items-center gap-1 py-1 px-3 rounded-full bg-strawberry-50 hover:bg-strawberry-100 transition-all cursor-pointer"
+          >
+            <i class="fa-solid fa-shuffle"></i>
+            <span>別の人を見る</span>
+          </button>
+        </div>
+        <div class="bg-strawberry-50/70 border border-strawberry-100 rounded-2xl p-4">
+          <p id="mini-world-text" class="text-sm sm:text-base font-medium text-rose-950 leading-relaxed mb-2"></p>
+          <p id="mini-world-meta" class="text-xs text-strawberry-400 text-right font-medium"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: World's Good Things -->
+    <section id="panel-world" class="tab-panel hidden space-y-6">
+      <div class="lace-card rounded-[2rem] p-6 sm:p-8 text-center">
+        <div class="w-14 h-14 rounded-full bg-strawberry-100 border-2 border-white text-2xl flex items-center justify-center mx-auto mb-4 shadow-sm animate-float">
+          🍓
+        </div>
+        <h2 class="text-xl sm:text-2xl font-black text-strawberry-500 mb-1">世界の誰かの「よかったこと」</h2>
+        <p class="font-serif italic text-xs text-strawberry-400 mb-2">Good mood spreads like magic ✦</p>
+        <p class="text-xs sm:text-sm text-rose-900/75 mb-6">
+          誰かの小さな前進やハッピーが、今日のあなたの追い風になる。
+        </p>
+
+        <div id="world-card" class="bg-gradient-to-br from-white to-strawberry-50/80 border-2 border-strawberry-100 rounded-3xl p-6 sm:p-8 mb-6 shadow-sm transition-all">
+          <div class="text-strawberry-300 text-2xl mb-3">♡</div>
+          <p id="world-text" class="text-lg sm:text-xl font-bold text-rose-950 leading-relaxed mb-4"></p>
+          <div class="flex items-center justify-center gap-2 text-xs text-strawberry-400">
+            <span id="world-author" class="font-bold text-strawberry-500"></span>
+            <span>•</span>
+            <span id="world-time"></span>
+          </div>
+        </div>
+
+        <button
+          id="shuffle-world-btn"
+          type="button"
+          class="w-full sm:w-auto btn-candy text-white font-bold text-sm sm:text-base py-3.5 px-8 rounded-full inline-flex items-center justify-center gap-2 cursor-pointer"
+        >
+          <i class="fa-solid fa-shuffle"></i>
+          <span>別の誰かのよかったことを見る</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Section 3: My Good Things Reflection -->
+    <section id="panel-mine" class="tab-panel hidden space-y-6">
+      <!-- Add Good Thing Form -->
+      <div class="lace-card rounded-[2rem] p-6 sm:p-8">
+        <h2 class="text-lg sm:text-xl font-black text-strawberry-500 mb-1 flex items-center gap-2">
+          <span>🎀</span>
+          <span>あなたの「よかったこと」を残す</span>
+        </h2>
+        <p class="text-xs sm:text-sm text-rose-900/75 mb-5">
+          悪い占いの履歴は残さない。勇気を出した行動や、嬉しかったことだけを記録しよう。
+        </p>
+
+        <form id="good-thing-form" class="space-y-4">
+          <input
+            id="good-thing-nickname"
+            type="text"
+            maxlength="20"
+            placeholder="ニックネーム（空欄なら「匿名」になります♡）"
+            class="w-full px-4 py-3 rounded-2xl bg-white border-2 border-strawberry-100 focus:border-strawberry-400 focus:ring-4 focus:ring-strawberry-100 outline-none text-sm text-rose-950 placeholder-strawberry-300 transition-all"
+          />
+
+          <textarea
+            id="good-thing-input"
+            rows="3"
+            maxlength="140"
+            required
+            placeholder="例：勇気を出して連絡した！ / イチゴのスイーツが美味しかった！"
+            class="w-full px-4 py-3.5 rounded-2xl bg-white border-2 border-strawberry-100 focus:border-strawberry-400 focus:ring-4 focus:ring-strawberry-100 outline-none text-sm sm:text-base text-rose-950 placeholder-strawberry-300 resize-none transition-all"
+          ></textarea>
+
+          <label class="flex items-center gap-3 p-3.5 rounded-2xl bg-strawberry-50/80 border border-strawberry-200/70 cursor-pointer hover:bg-strawberry-50 transition-all select-none">
+            <input
+              id="share-world-toggle"
+              type="checkbox"
+              class="w-5 h-5 rounded accent-strawberry-500 cursor-pointer"
+            />
+            <div>
+              <span class="block text-sm font-bold text-rose-900">世界にもこっそり共有する</span>
+              <span class="block text-xs text-strawberry-400">ランダムで誰かの画面に「よかったこと」として届きます</span>
+            </div>
+          </label>
+
+          <button
+            type="submit"
+            class="w-full btn-candy text-white font-bold text-sm sm:text-base py-3.5 px-6 rounded-full flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <i class="fa-solid fa-heart"></i>
+            <span>この「よかったこと」を記録する</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- My Timeline -->
+      <div class="glass-card rounded-[2rem] p-6 sm:p-8">
+        <div class="flex items-center justify-between mb-4">
+          <h3 class="text-base sm:text-lg font-black text-strawberry-500">
+            あなたのよかったこと履歴
+          </h3>
+          <span id="my-count" class="text-xs font-bold bg-strawberry-100 text-strawberry-600 px-3 py-1 rounded-full">0件</span>
+        </div>
+
+        <div id="my-list" class="space-y-3">
+          <!-- Populated by JS -->
+        </div>
+
+        <div id="my-empty" class="text-center py-8 text-strawberry-300 text-sm">
+          <span class="text-3xl mb-2 block">🍀</span>
+          まだ記録がありません。<br />今日のちいさな「よかった」を1つ残してみよう！
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center mt-10 text-xs text-strawberry-400">
+      <p class="font-display text-base text-strawberry-400 mb-1">Hello, Lucky!</p>
+      <p class="font-hand">嫌いの美学から生まれた実験室 ♡</p>
+    </footer>
+  </main>
+
+  <script>
+    // =========================================
+    // 1. World Proverbs Database
+    // =========================================
+    const PROVERBS = [
+      { origin: 'ENGLISH', en: 'Fortune favors the bold.', ja: '運命は勇気ある者に微笑む。' },
+      { origin: 'ARABIC', en: 'One day honey, one day onion.', ja: 'ある日はハチミツ、ある日はタマネギ。' },
+      { origin: 'ITALIAN', en: 'Live, horse, for the grass will grow.', ja: '馬よ生き延びろ、いまに草が伸びるから。' },
+      { origin: 'ENGLISH', en: 'Every cloud has a silver lining.', ja: 'どんな雲にも、その裏には銀色の光が差している。' },
+      { origin: 'ENGLISH', en: 'After the rain comes the rainbow.', ja: '雨のあとには必ず虹が出る。' },
+      { origin: 'FRENCH', en: 'After the rain, the fine weather.', ja: '雨降って地固まる、その先に晴天あり。' },
+      { origin: 'ENGLISH', en: 'Fall seven times, stand up eight.', ja: '七転び八起き。' },
+      { origin: 'ENGLISH', en: 'Believe you can and you’re halfway there.', ja: 'できると信じれば、もう半分は達成したも同然。' },
+      { origin: 'LATIN', en: 'Carpe diem.', ja: '今この瞬間を楽しめ（今を生きろ）。' },
+      { origin: 'ENGLISH', en: 'Good things take time.', ja: '良いことには、それなりの時間がかかるもの。' },
+      { origin: 'SPANISH', en: 'There is no evil that lasts a hundred years.', ja: '100年続く悪運なんてない。' },
+      { origin: 'ENGLISH', en: 'A journey of a thousand miles begins with a single step.', ja: '千里の道も一歩から。' },
+      { origin: 'GERMAN', en: 'Every beginning is hard.', ja: '何事も最初はちょっと大変。だから踏み出せたら大優勝。' },
+      { origin: 'ENGLISH', en: 'Nothing ventured, nothing gained.', ja: '冒険しなければ、何も得られない。' },
+      { origin: 'ENGLISH', en: 'The best is yet to come.', ja: '最高なことは、これからやってくる。' },
+      { origin: 'ENGLISH', en: 'You are enough just as you are.', ja: 'あなたはあなたのままで、もう十分すぎるほど素敵。' },
+      { origin: 'ENGLISH', en: 'Bloom where you are planted.', ja: '今いるその場所で、あなたの花を咲かせよう。' },
+      { origin: 'ENGLISH', en: 'Happiness depends upon ourselves.', ja: '幸せは、自分自身で決めることができる。' },
+      { origin: 'ITALIAN', en: 'All roads lead to Rome.', ja: 'すべての道はローマへ通ず（どの選択も正解になる）。' },
+      { origin: 'ENGLISH', en: 'Stars can’t shine without darkness.', ja: '暗闇がなければ、星は輝くことができない。' },
+      { origin: 'ENGLISH', en: 'Keep your face always toward the sunshine.', ja: 'いつも顔を太陽の方へ向けていよう。' },
+      { origin: 'ENGLISH', en: 'Do what makes your soul shine.', ja: 'あなたの心がワクワクする方を選ぼう。' },
+      { origin: 'ENGLISH', en: 'Turn your wounds into wisdom.', ja: '傷ついた経験は、あなたの知恵に変わる。' },
+      { origin: 'ENGLISH', en: 'Magic is believing in yourself.', ja: '魔法とは、自分自身を信じること。' },
+      { origin: 'ENGLISH', en: 'Today is a good day to have a good day.', ja: '今日は、いい一日にするのにぴったりの日。' },
+      { origin: 'ENGLISH', en: 'Small steps every day.', ja: '毎日のちいさな一歩が、大きな未来をつくる。' },
+      { origin: 'ENGLISH', en: 'Trust the timing of your life.', ja: 'あなたの人生のタイミングを信じてみよう。' },
+      { origin: 'ENGLISH', en: 'Let your smile change the world.', ja: 'あなたの笑顔が、きっと世界をちょっと変える。' },
+      { origin: 'ENGLISH', en: 'Everything happens for a reason.', ja: '起きることにはすべて、いい意味がある。' },
+      { origin: 'ENGLISH', en: 'Be your own kind of beautiful.', ja: 'あなたらしい可愛さ・素敵さを大切に。' },
+      { origin: 'ENGLISH', en: 'Where there is love there is life.', ja: '愛があるところに、人生の喜びがある。' },
+      { origin: 'ENGLISH', en: 'Dream big, start small.', ja: '夢は大きく、スタートは小さくでOK。' },
+      { origin: 'ENGLISH', en: 'You got this.', ja: 'あなたなら、きっと大丈夫。' },
+      { origin: 'ENGLISH', en: 'Love wins.', ja: '最後には、きっと愛が勝つ。' },
+      { origin: 'ENGLISH', en: 'Follow your heart.', ja: 'あなたの心の声についていこう。' },
+      { origin: 'ENGLISH', en: 'Stay golden.', ja: 'そのままのキラキラしたあなたでいてね。' },
+      { origin: 'ENGLISH', en: 'Life is short, make it sweet.', ja: '人生は短いから、甘い時間にしよう。' },
+      { origin: 'ENGLISH', en: 'Better late than never.', ja: '遅くなっても、やらないよりずっといい。' },
+      { origin: 'ENGLISH', en: 'Action cures fear.', ja: '行動こそが、不安を消してくれる特効薬。' },
+      { origin: 'ENGLISH', en: 'Joy is contagious.', ja: 'ご機嫌は、きっと周りにも伝染する。' }
+    ];
+
+    // =========================================
+    // 2. Simple One-liner Messages (User Originals)
+    // =========================================
+    const MESSAGES = [
+      '今やめようと思ったことをするべき時は今',
+      '迷ってる時点で答えは決まってる',
+      'たったひとりのためにこんなに悩める',
+      '気分を上げられるのは自分しかいない',
+      '成功したらラッキー！失敗したら経験！',
+      '早く伝えなよ、その気持ち',
+      '大丈夫、幸せになるから',
+      '優しいきみがもっともっと笑えるといいな',
+      '美味しいケーキでも買ってくるよ',
+      'アンタが世界一！いや、宇宙一！',
+      '賢くなるんだ、今よりずっと',
+      'おめでとう！これは糧になりました！',
+      'その感情もいつか思い出すでしょう',
+      'うまくいくって永久保証されてます',
+      '連絡してみなよ〜〜',
+      '諦めたらそれはそれでPK戦始められるじゃんね',
+      'その想像力、ぜったい才能あるって！',
+      '深呼吸した？？してない？しなさい！',
+      '悔しいって言ってもいいよ',
+      '悲しいって気持ち味わったっていいよ',
+      '怖いね。…怖い、って認めてるね',
+      '口角アゲてこー！',
+      '事実？想像？それとも妄想？',
+      'あなたが落としたいのは過去のあいつですか？それとも未来の恋人ですか？',
+      '恋してる君が可愛い',
+      'たぶんバレてるよ、前よりもっと可愛いから',
+      '努力ができる人、1%',
+      '苦しむようなら止まる勇気も必要',
+      '青春してんな〜〜',
+      'マジで決めたの？ほんとに？？後悔するなよー',
+      '思わせぶりって犯罪なんだからね',
+      'あいつからの連絡待つより動いた方がカッコよくない？',
+      'ぶっちゃけ占いよりも行動で未来は変わりますby Gemini',
+      '適度に息抜きしましょ〜〜ダンスでもしてさ🕺✨',
+      'それより早く寝な！！！！！！',
+      'うわっ占い最悪かも！？おっしゃ未来変えてこ〜〜のスタンス',
+      'いつも心にギャルマインド',
+      '１回だけでいいから！ね？やってみなよ？ね？',
+      'ごめんじゃなくて、ありがとだろっ！',
+      '世紀の大発見：これじゃ無理ってことがわかった'
+    ];
+
+    // =========================================
+    // 3. Mock World "Good Things" Pool (Nickname only)
+    // =========================================
+    const DEFAULT_WORLD_POSTS = [
+      { text: '気になってた人に思い切って連絡したら、思ったよりすぐ返事が来て嬉しかった！', author: 'さくら', time: '少し前' },
+      { text: '朝のコーヒーがいつもより美味しく淹れられた。それだけで今日はいい日になる気がする。', author: 'もか', time: '2時間前' },
+      { text: 'ずっと迷ってたことをやってみたら、意外とめちゃくちゃ楽しかった！動いて正解だった。', author: 'りり', time: '今日' },
+      { text: '帰り道の空が信じられないくらい綺麗なオレンジ色で、思わず深呼吸した。', author: 'はる', time: '昨日' },
+      { text: '勇気を出して自分から「おはよう」って言ったら、相手がすごくいい笑顔で返してくれた。', author: 'ゆめ', time: '今日' },
+      { text: '後回しにしていた連絡を1件だけ片付けられた！めちゃくちゃスッキリした。', author: 'あおい', time: '3時間前' },
+      { text: '自分の直感を信じて選んだお店が大当たりだった。やっぱり自分の感覚ってすごい。', author: 'のあ', time: '昨日' }
+    ];
+
+    const STORAGE_MY_KEY = 'oikaze_my_good_things_v1';
+    const STORAGE_WORLD_KEY = 'oikaze_world_good_things_v1';
+
+    // Load data from localStorage safely
+    function loadJSON(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        if (!raw) return fallback;
+        const parsed = JSON.parse(raw);
+        return Array.isArray(parsed) ? parsed : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function saveJSON(key, value) {
+      try {
+        localStorage.setItem(key, JSON.stringify(value));
+      } catch (e) {
+        console.warn('localStorage save failed:', e);
+      }
+    }
+
+    let myGoodThings = loadJSON(STORAGE_MY_KEY, []);
+    let worldPool = loadJSON(STORAGE_WORLD_KEY, DEFAULT_WORLD_POSTS);
+    if (worldPool.length === 0) worldPool = [...DEFAULT_WORLD_POSTS];
+
+    let lastProverbIndex = -1;
+    let lastMessageIndex = -1;
+    let lastWorldIndex = -1;
+    let currentFortuneData = null;
+    let selectedTopic = '';
+
+    // =========================================
+    // 3. UI Helpers
+    // =========================================
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const msgEl = document.getElementById('toast-message');
+      msgEl.textContent = message;
+      toast.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        toast.classList.remove('opacity-0');
+        toast.classList.add('opacity-100');
+      });
+      setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0');
+        setTimeout(() => toast.classList.add('hidden'), 300);
+      }, 2400);
+    }
+
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-panel').forEach(panel => {
+        panel.classList.add('hidden');
+        panel.classList.remove('animate-fade-up');
+      });
+      const target = document.getElementById(`panel-${tabName}`);
+      if (target) {
+        target.classList.remove('hidden');
+        void target.offsetWidth; // trigger reflow for animation
+        target.classList.add('animate-fade-up');
+      }
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        const isActive = btn.dataset.tab === tabName;
+        if (isActive) {
+          btn.className = 'tab-btn active-tab py-2 px-1 sm:px-2 rounded-full transition-all flex flex-col items-center justify-center leading-tight bg-gradient-to-r from-strawberry-400 to-strawberry-500 text-white shadow-sm cursor-pointer';
+        } else {
+          btn.className = 'tab-btn py-2 px-1 sm:px-2 rounded-full text-strawberry-500 hover:bg-strawberry-50 transition-all flex flex-col items-center justify-center leading-tight cursor-pointer';
+        }
+      });
+    }
+
+    function pickRandomIndex(length, excludeIndex) {
+      if (length <= 1) return 0;
+      let idx = Math.floor(Math.random() * length);
+      while (idx === excludeIndex) {
+        idx = Math.floor(Math.random() * length);
+      }
+      return idx;
+    }
+
+    // =========================================
+    // 4. Fortune Draw Logic
+    // =========================================
+    function drawFortune() {
+      const pIdx = pickRandomIndex(PROVERBS.length, lastProverbIndex);
+      lastProverbIndex = pIdx;
+      const proverb = PROVERBS[pIdx];
+
+      const mIdx = pickRandomIndex(MESSAGES.length, lastMessageIndex);
+      lastMessageIndex = mIdx;
+      const message = MESSAGES[mIdx];
+
+      currentFortuneData = { proverb, message };
+
+      const topicInput = document.getElementById('hesitation-input').value.trim();
+      const resultCard = document.getElementById('fortune-result');
+      const topicWrap = document.getElementById('result-topic-wrap');
+      const topicEl = document.getElementById('result-topic');
+
+      document.getElementById('result-origin').textContent = proverb.origin;
+      document.getElementById('result-proverb-en').textContent = `“${proverb.en}”`;
+      document.getElementById('result-proverb-ja').textContent = proverb.ja;
+      document.getElementById('result-message').textContent = message;
+
+      const displayTopic = topicInput || selectedTopic;
+      if (displayTopic) {
+        topicEl.textContent = displayTopic;
+        topicWrap.classList.remove('hidden');
+      } else {
+        topicWrap.classList.add('hidden');
+      }
+
+      resultCard.classList.remove('hidden', 'animate-fade-up');
+      void resultCard.offsetWidth;
+      resultCard.classList.add('animate-fade-up');
+
+      resultCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    // =========================================
+    // 5. World Good Things Logic
+    // =========================================
+    function renderRandomWorldPost() {
+      const idx = pickRandomIndex(worldPool.length, lastWorldIndex);
+      lastWorldIndex = idx;
+      const post = worldPool[idx];
+
+      // Mini preview on home tab
+      document.getElementById('mini-world-text').textContent = `「${post.text}」`;
+      document.getElementById('mini-world-meta').textContent = `— ${post.author}・${post.time}`;
+
+      // Full card on world tab
+      const card = document.getElementById('world-card');
+      card.classList.remove('animate-fade-up');
+      void card.offsetWidth;
+      document.getElementById('world-text').textContent = post.text;
+      document.getElementById('world-author').textContent = post.author;
+      document.getElementById('world-time').textContent = post.time;
+      card.classList.add('animate-fade-up');
+    }
+
+    // =========================================
+    // 6. My Good Things Logic
+    // =========================================
+    function formatNow() {
+      const d = new Date();
+      const m = d.getMonth() + 1;
+      const day = d.getDate();
+      const h = String(d.getHours()).padStart(2, '0');
+      const min = String(d.getMinutes()).padStart(2, '0');
+      return `${m}/${day} ${h}:${min}`;
+    }
+
+    function escapeHTML(str) {
+      return str.replace(/[&<>"']/g, s => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;'
+      }[s]));
+    }
+
+    function renderMyList() {
+      const listEl = document.getElementById('my-list');
+      const emptyEl = document.getElementById('my-empty');
+      const countEl = document.getElementById('my-count');
+
+      countEl.textContent = `${myGoodThings.length}件`;
+
+      if (myGoodThings.length === 0) {
+        listEl.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        return;
+      }
+
+      emptyEl.classList.add('hidden');
+      listEl.innerHTML = myGoodThings.map((item, index) => `
+        <div class="bg-white/95 border border-strawberry-100 rounded-2xl p-4 shadow-sm flex items-start justify-between gap-3 animate-fade-up">
+          <div class="min-w-0">
+            <p class="text-sm sm:text-base font-medium text-rose-950 leading-relaxed break-words">${escapeHTML(item.text)}</p>
+            <div class="flex items-center gap-2 mt-2 text-xs text-strawberry-300">
+              <span><i class="fa-regular fa-clock mr-1"></i>${escapeHTML(item.time)}</span>
+              ${item.shared ? '<span class="inline-flex items-center gap-1 text-strawberry-500 bg-strawberry-50 px-2.5 py-0.5 rounded-full font-bold"><i class="fa-solid fa-heart text-[10px]"></i>世界へ共有中</span>' : ''}
+            </div>
+          </div>
+          <button
+            type="button"
+            onclick="deleteMyItem(${index})"
+            title="削除"
+            class="text-strawberry-200 hover:text-strawberry-500 p-1.5 rounded-lg transition-colors shrink-0 cursor-pointer"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+      `).join('');
+    }
+
+    window.deleteMyItem = function(index) {
+      myGoodThings.splice(index, 1);
+      saveJSON(STORAGE_MY_KEY, myGoodThings);
+      renderMyList();
+      showToast('記録を削除しました');
+    };
+
+    // =========================================
+    // 7. Event Listeners & Init
+    // =========================================
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    // Quick Topic Chip Selection (Toggleable, optional)
+    document.querySelectorAll('.topic-chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        const value = chip.dataset.topic;
+        const isSame = selectedTopic === value;
+        selectedTopic = isSame ? '' : value;
+
+        document.querySelectorAll('.topic-chip').forEach(c => {
+          const active = c.dataset.topic === selectedTopic;
+          if (active) {
+            c.className = 'topic-chip px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-strawberry-500 border-2 border-strawberry-500 text-white shadow-sm transition-all cursor-pointer';
+          } else {
+            c.className = 'topic-chip px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-white border-2 border-strawberry-100 text-strawberry-500 hover:bg-strawberry-50 transition-all cursor-pointer';
+          }
+        });
+      });
+    });
+
+    document.getElementById('draw-btn').addEventListener('click', drawFortune);
+    document.getElementById('redraw-btn').addEventListener('click', drawFortune);
+    document.getElementById('goto-log-btn').addEventListener('click', () => switchTab('mine'));
+
+    // SNS Share Actions
+    function getShareText() {
+      if (!currentFortuneData) return 'Hello, Lucky! ♡ 今日の背中押し占い';
+      return `【Hello, Lucky!】\n“${currentFortuneData.proverb.en}”\n（${currentFortuneData.proverb.ja}）\n\n♡ ${currentFortuneData.message}\n#HelloLucky`;
+    }
+
+    // Wrap text helper for Canvas image generation
+    function drawWrappedText(ctx, text, x, y, maxWidth, lineHeight) {
+      const chars = Array.from(text);
+      let line = '';
+      let currentY = y;
+      for (let i = 0; i < chars.length; i++) {
+        const testLine = line + chars[i];
+        const metrics = ctx.measureText(testLine);
+        if (metrics.width > maxWidth && line.length > 0) {
+          ctx.fillText(line, x, currentY);
+          line = chars[i];
+          currentY += lineHeight;
+        } else {
+          line = testLine;
+        }
+      }
+      ctx.fillText(line, x, currentY);
+      return currentY + lineHeight;
+    }
+
+    // Generate a cute card image for Instagram Stories / X / LINE
+    document.getElementById('save-image-btn').addEventListener('click', () => {
+      if (!currentFortuneData) {
+        showToast('まずはLuckyを引いてね！');
+        return;
+      }
+
+      const canvas = document.createElement('canvas');
+      const w = 1080;
+      const h = 1350; // Instagram 4:5 portrait ratio (looks great everywhere)
+      canvas.width = w;
+      canvas.height = h;
+      const ctx = canvas.getContext('2d');
+
+      // Background gradient
+      const bg = ctx.createLinearGradient(0, 0, w, h);
+      bg.addColorStop(0, '#fff0f5');
+      bg.addColorStop(0.5, '#ffe4ee');
+      bg.addColorStop(1, '#e8faf3');
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, w, h);
+
+      // Subtle polka dots
+      ctx.fillStyle = 'rgba(255, 150, 190, 0.25)';
+      for (let x = 40; x < w; x += 60) {
+        for (let y = 40; y < h; y += 60) {
+          ctx.beginPath();
+          ctx.arc(x, y, 4, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+
+      // Outer white card with rounded corners
+      const pad = 70;
+      const cw = w - pad * 2;
+      const ch = h - pad * 2;
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.94)';
+      ctx.beginPath();
+      ctx.roundRect(pad, pad, cw, ch, 56);
+      ctx.fill();
+
+      // Dashed pink inner border
+      ctx.strokeStyle = 'rgba(255, 150, 190, 0.85)';
+      ctx.lineWidth = 5;
+      ctx.setLineDash([18, 14]);
+      ctx.beginPath();
+      ctx.roundRect(pad + 26, pad + 26, cw - 52, ch - 52, 42);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.textAlign = 'center';
+
+      // Header title
+      ctx.fillStyle = '#f53b7f';
+      ctx.font = 'bold 84px "Pacifico", Georgia, serif';
+      ctx.fillText('Hello, Lucky!', w / 2, 260);
+
+      ctx.fillStyle = '#ff96be';
+      ctx.font = 'italic 30px "Playfair Display", Georgia, serif';
+      ctx.fillText('— Today\'s Lucky Words ♡ —', w / 2, 325);
+
+      // Origin badge
+      ctx.fillStyle = '#9ab973';
+      ctx.font = 'bold 28px "Zen Maru Gothic", sans-serif';
+      ctx.fillText(`🍀 ${currentFortuneData.proverb.origin}`, w / 2, 420);
+
+      // English Proverb
+      ctx.fillStyle = '#f53b7f';
+      ctx.font = 'italic bold 52px "Playfair Display", Georgia, serif';
+      let nextY = drawWrappedText(ctx, `“${currentFortuneData.proverb.en}”`, w / 2, 520, cw - 160, 72);
+
+      // Japanese translation
+      ctx.fillStyle = '#4c0519';
+      ctx.font = 'bold 38px "Zen Maru Gothic", sans-serif';
+      nextY = drawWrappedText(ctx, currentFortuneData.proverb.ja, w / 2, nextY + 35, cw - 160, 56);
+
+      // Pink message box
+      const boxY = Math.max(nextY + 60, 790);
+      const boxH = 260;
+      ctx.fillStyle = '#fff0f5';
+      ctx.beginPath();
+      ctx.roundRect(pad + 70, boxY, cw - 140, boxH, 36);
+      ctx.fill();
+      ctx.strokeStyle = '#ffc4da';
+      ctx.lineWidth = 4;
+      ctx.stroke();
+
+      // Main one-liner message
+      ctx.fillStyle = '#4c0519';
+      ctx.font = 'bold 46px "Zen Maru Gothic", sans-serif';
+      drawWrappedText(ctx, currentFortuneData.message, w / 2, boxY + 95, cw - 220, 68);
+
+      // Footer
+      ctx.fillStyle = '#ff96be';
+      ctx.font = 'bold 28px "Zen Maru Gothic", sans-serif';
+      ctx.fillText('全人類ハッピー化計画💫  #HelloLucky', w / 2, h - 145);
+
+      // Show image in modal so users can long-press to save to Photos
+      const dataUrl = canvas.toDataURL('image/png');
+      const modal = document.getElementById('image-modal');
+      const imgEl = document.getElementById('generated-lucky-img');
+      imgEl.src = dataUrl;
+      modal.classList.remove('hidden');
+
+      const dlBtn = document.getElementById('download-lucky-img-btn');
+      dlBtn.onclick = () => {
+        const link = document.createElement('a');
+        link.download = `hello-lucky-${Date.now()}.png`;
+        link.href = dataUrl;
+        link.click();
+        showToast('画像をダウンロードしたよ📸♡');
+      };
+    });
+
+    // Close image modal handlers
+    document.getElementById('close-image-modal').addEventListener('click', () => {
+      document.getElementById('image-modal').classList.add('hidden');
+    });
+    document.getElementById('image-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'image-modal') {
+        e.currentTarget.classList.add('hidden');
+      }
+    });
+
+    document.getElementById('copy-result-btn').addEventListener('click', () => {
+      const text = getShareText();
+      const temp = document.createElement('textarea');
+      temp.value = text;
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand('copy');
+      document.body.removeChild(temp);
+      showToast('結果をコピーしたよ♡');
+    });
+
+    document.getElementById('shuffle-mini-btn').addEventListener('click', renderRandomWorldPost);
+    document.getElementById('shuffle-world-btn').addEventListener('click', renderRandomWorldPost);
+
+    document.getElementById('good-thing-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nickInput = document.getElementById('good-thing-nickname');
+      const input = document.getElementById('good-thing-input');
+      const shareToggle = document.getElementById('share-world-toggle');
+      const text = input.value.trim();
+      const nickname = nickInput.value.trim() || '匿名';
+      if (!text) return;
+
+      const entry = {
+        text,
+        author: nickname,
+        time: formatNow(),
+        shared: shareToggle.checked
+      };
+
+      myGoodThings.unshift(entry);
+      saveJSON(STORAGE_MY_KEY, myGoodThings);
+
+      if (shareToggle.checked) {
+        worldPool.unshift({
+          text,
+          author: nickname,
+          time: 'たった今'
+        });
+        saveJSON(STORAGE_WORLD_KEY, worldPool);
+        showToast('記録＆世界にもこっそり共有しました！');
+      } else {
+        showToast('「よかったこと」を記録しました！');
+      }
+
+      input.value = '';
+      shareToggle.checked = false;
+      renderMyList();
+    });
+
+    // Initial render
+    window.addEventListener('DOMContentLoaded', () => {
+      renderRandomWorldPost();
+      renderMyList();
+    });
+  </script>
+</body>
+</html>
